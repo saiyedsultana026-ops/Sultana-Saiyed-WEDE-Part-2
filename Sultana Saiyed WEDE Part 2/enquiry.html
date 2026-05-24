@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evolve Tennis Academy - Enquiry Form</title>
+    <!--Linking to css-->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!--Header-->
+    <header class="site-header">
+        <div class="header-main-row">
+            <!--Logo-->
+            <img src="images/evolve tennis academy logo.jpg" alt="Evolve Tennis Academy Logo" class="site-logo">
+            <!--Business name-->
+            <h1 class="site-title">Evolve Tennis Academy</h1>
+        </div>
+
+        <!--Moving text-->
+        <marquee class="announcement-ticker">PRESTIGE TENNIS COACHING FOR YOUNG AND OLD</marquee>
+
+        <!--Navigation-->
+        <nav class="navigation-bar">
+            <table>
+                <tr>
+                    <td><a href="index.html">Home Page</a></td>
+                    <td><a href="about.html">About Us</a></td>
+                    <td><a href="services.html">Services</a></td>
+                    <td><a href="enquiry.html" class="active-page">Enquiry</a></td>
+                    <td><a href="contact.html">Contact Us</a></td>
+                </tr>
+            </table>
+        </nav>
+    </header>
+    <!--Border -->
+    <main class="page-wrapper">
+
+        <!--image and text next to each other -->
+        <section class="enquiry-split-container">
+            
+            <!--Form-->
+            <div class="enquiry-form-side">
+                <h2 class="capsule-heading">Enquiry Form</h2>
+                
+                <form action="#" method="POST" class="academy-form">
+                    <p class="form-group">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" required placeholder="Your Name">
+                    </p>
+
+                    <p class="form-group">
+                        <label for="surname">Surname:</label>
+                        <input type="text" id="surname" name="surname" required placeholder="Your Surname">
+                    </p>
+
+                    <p class="form-group">
+                        <label for="phone">Contact Number:</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="e.g. 012 345 6789">
+                    </p>
+
+                    <p class="form-group">
+                        <label for="email">Email Address:</label>
+                        <input type="email" id="email" name="email" required placeholder="name@example.com">
+                    </p>
+
+                    <p class="form-group">
+                        <label for="club">Which Club / Facility?</label>
+                        <select id="club" name="club">
+                            <option value="frameby">Hoërskool Frameby Courts</option>
+                            <option value="wembley">Wembley Tennis Club</option>
+                            <option value="sunridge">Sunridge Primary School</option>
+                            <option value="harvest">Harvest Christian School</option>
+                        </select>
+                    </p>
+
+                    <p class="form-group">
+                        <label for="level">Current Player Level:</label>
+                        <select id="level" name="level">
+                            <option value="beginner">Beginner</option>
+                            <option value="basics">Basics</option>
+                            <option value="intermediate">Intermediate</option>
+                            <option value="advanced">Advanced</option>
+                        </select>
+                    </p>
+
+                    <p class="form-group">
+                        <label for="coach">Select a Preferred Coach:</label>
+                        <select id="coach" name="coach">
+                            <option value="danie">Danie Van Zyl</option>
+                            <option value="kianu">Kianu Jonker</option>
+                            <option value="leila">Leila Nel</option>
+                            <option value="xander">Xander Shawn Elkington</option>
+                            <option value="nathan">Nathan Filen</option>
+                            <option value="ethan">Ethan Gibbons</option>
+                            <option value="tinashe">Tinashe Chirare</option>
+                        </select>
+                    </p>
+
+                    <p class="form-submit-row">
+                        <button type="submit" class="btn-submit">Submit Enquiry</button>
+                    </p>
+                </form>
+            </div>
+
+            <!--Image-->
+            <div class="enquiry-image-side">
+                <img src="images/evolve Tennis Academy enqury page.jpg" alt="Evolve Tennis Academy Court Training" class="enquiry-side-img">
+            </div>
+
+
+        </section>
+
+    </main>
+    <!--Footer-->
+    <footer class="site-footer">
+        <p>&copy; by <i>Better-In Marketing</i></p>
+    </footer>
+
+
+</body>
+</html>
