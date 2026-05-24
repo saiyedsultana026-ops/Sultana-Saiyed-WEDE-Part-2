@@ -22,7 +22,7 @@ body {
     max-width: 1400px;
     margin: 20px auto;
     padding: 20px;
-    border: 2px solid #002147; /* Thin Navy Blue Border */
+    border: 2px solid #002147;
     background-color: #ffffff;
     border-radius: 8px;
 }
@@ -32,7 +32,7 @@ body {
     background-color: #002147;
     color: #ffffff;
     width: 100%;
-    min-height: 180px; /*Header height*/
+    min-height: 180px;
     padding: 15px 30px;
     display: flex;
     flex-direction: column;
@@ -53,9 +53,8 @@ body {
     height: 70px;
     border-radius: 50%;
     object-fit: cover;
-    border: 2px solid #93430e; /* Clay Orange highlight ring */
+    border: 2px solid #93430e;
 }
-
 /*Main heading*/
 .site-title {
     font-size: 2.2rem;
@@ -66,7 +65,7 @@ body {
 
 /*Moving text styling*/
 .announcement-ticker {
-    background-color: #e65c00; /* Clay Orange */
+    background-color: #e65c00;
     color: #ffffff;
     font-weight: bold;
     padding: 4px 0;
@@ -108,7 +107,7 @@ body {
     color: #002147;
 }
 
-/* Bold colored tag identifying the current active page link */
+
 .navigation-bar a.active-page {
     background-color: #4cbb17;
     color: #002147;
@@ -118,7 +117,7 @@ body {
 /*Capsule heading */
 .capsule-heading {
     display: inline-block;
-    background: linear-gradient(135deg, #002147, #003366); /* Navy Blue Base */
+    background: linear-gradient(135deg, #002147, #003366); 
     color: #ffffff !important;
     padding: 10px 30px;
     border-radius: 50px; /*capsule*/
@@ -157,7 +156,7 @@ body {
     left: 0;
     width: 100%;
     height: 100%;
-    background: rgba(0, 33, 71, 0.6); /* Soft dark Navy sheet giving text clear view tint */
+    background: rgba(0, 33, 71, 0.6);
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -368,7 +367,7 @@ body {
 .enquiry-split-container {
     display: flex;
     gap: 30px;
-    align-items: stretch; /* Image next to text*/
+    align-items: stretch;
 }
 
 .enquiry-form-side, .enquiry-image-side {
@@ -505,9 +504,9 @@ body {
 .tennis-animation-container {
     width: 100%;
     height: 150px;
-    background-color: #4cbb17; /* tennis court */
+    background-color: #4cbb17; 
     position: relative;
-    border: 3px solid #ffffff; /*lines on th court*/
+    border: 3px solid #ffffff;
     border-radius: 4px;
     overflow: hidden;
 }
@@ -532,7 +531,7 @@ body {
     top: 55%;
     width: 20px;
     height: 20px;
-    background-color: #ccff00; /* Neon Tennis Ball Yellow-Green */
+    background-color: #ccff00;
     border-radius: 50%;
     box-shadow: 0 0 8px rgba(255,255,255,0.8);
     animation: bounceBall 4s infinite ease-in-out;
@@ -543,9 +542,12 @@ body {
 }
 @keyframes bounceBall {
     0%, 100% { left: 12%; top: 55%; }
-    25% { top: 20%; } /* Mid-air arc left side */
-    50% { left: 85%; top: 55%; }
-    75% { top: 20%; } /* Mid-air arc right side */
+    25% { top: 20%; 
+    }
+    50% { left: 85%; top: 55%;
+     }
+    75% { top: 20%; 
+    }
 }
 
 /*Footer sectiom*/
